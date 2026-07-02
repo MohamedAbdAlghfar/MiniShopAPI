@@ -1,0 +1,26 @@
+### Get All Products
+GET http://127.0.0.1:5000/api/products
+
+### Create Product
+POST http://127.0.0.1:5000/api/products
+Content-Type: application/json
+
+{
+    "name": "book",
+    "price": 300,
+    "color": "white"
+}
+
+### Get Single Product
+GET http://127.0.0.1:5000/api/products/2
+
+### Update Product
+PUT http://127.0.0.1:5000/api/products/1
+Content-Type: application/json
+
+{
+    "name": "note book updated"
+}
+
+### Delete Product
+DELETE http://127.0.0.1:5000/api/products/1

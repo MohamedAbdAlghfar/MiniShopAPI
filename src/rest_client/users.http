@@ -1,0 +1,52 @@
+### Get All Users
+GET http://127.0.0.1:5000/api/users
+
+### Create User
+POST http://127.0.0.1:5000/api/users
+Content-Type: application/json
+
+{
+    "name": "ahmed",
+    "email": "ahmed@gmail.com",
+    "password": "12345678",
+    "age": 27
+}
+
+### Get Single User
+GET http://127.0.0.1:5000/api/users/1
+
+### Update User
+PUT http://127.0.0.1:5000/api/users/1
+Content-Type: application/json
+
+{
+    "name": "mohamed updated"
+}
+
+### Delete User
+DELETE http://127.0.0.1:5000/api/users/1
+
+### Register
+POST http://127.0.0.1:5000/api/users/auth/register
+Content-Type: application/json
+
+{
+    "name": "yousef",
+    "email": "yousef@gmail.com",
+    "password": "12345678",
+    "age": 39
+}
+
+### Login
+POST http://127.0.0.1:5000/api/users/auth/login
+Content-Type: application/json
+
+{
+    "email": "kamal@gmail.com",
+    "password": "12345678"
+}
+
+### Get Current User
+GET http://127.0.0.1:5000/api/users/current-user
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywidXNlclR5cGUiOiJ1c2VyIiwiaWF0IjoxNzgyODEzNzY3LCJleHAiOjE3ODI5MDAxNjd9.a14nVn-LQALwbDe-scyl78c4VtuQ4AkGflJUOEkr4fE
+Content-Type: application/json
